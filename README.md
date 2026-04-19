@@ -1,4 +1,1 @@
-the 8mb bin is for apps and resources of the watch, while the 16mb is for firmware
-the model of the chips is: puya PY25Q128HA and the 8mb is PY25Q64HA, if you want to modify you can
-changing apps and more, i created this repo for people that bricked them watches, and don't have a dump for it
-i used ch341a, i dessoldered the chips of the watch so i can dump the .bin files
+The 8MB .bin file contains the apps and resources of the watch, while the 16MB file is for the firmware. The chip models are: Puya PY25Q128HA (16MB) and PY25Q64HA (8MB). If you want to modify the watch, you can change apps and more using these files. I created this repo for people who bricked their watches and don't have a backup. I used a CH341A programmer and desoldered the chips from the board to get these clean dumps
